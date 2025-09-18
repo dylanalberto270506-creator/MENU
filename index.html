@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antojitos Mexicanos Paty - Menú Digital V2.0</title>
+    <link rel="stylesheet" href="css/menu-v2-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Principal -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo-section">
+                <div class="restaurant-icon">🏛️</div>
+                <h1 class="main-title">Antojitos Mexicanos Paty</h1>
+                <p class="subtitle">Auténtico sabor tradicional</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Barra de Navegación Completa -->
+    <nav class="navigation" id="mainNavigation">
+        <div class="nav-container">
+            <a href="#especialidad" class="nav-link active" data-section="especialidad">
+                <i class="fas fa-crown"></i>
+                <span>Especialidad de la Casa</span>
+            </a>
+            <a href="#tlacoyos" class="nav-link" data-section="tlacoyos">
+                <i class="fas fa-circle"></i>
+                <span>Tlacoyos</span>
+            </a>
+            <a href="#sopes" class="nav-link" data-section="sopes">
+                <i class="fas fa-bowl-food"></i>
+                <span>Sopes</span>
+            </a>
+            <a href="#quesadillas" class="nav-link" data-section="quesadillas">
+                <i class="fas fa-cheese"></i>
+                <span>Quesadillas</span>
+            </a>
+            <a href="#combinadas" class="nav-link" data-section="combinadas">
+                <i class="fas fa-utensils"></i>
+                <span>Combinadas</span>
+            </a>
+            <a href="#tostadas" class="nav-link" data-section="tostadas">
+                <i class="fas fa-cookie"></i>
+                <span>Tostadas</span>
+            </a>
+            <a href="#tacos-dorados" class="nav-link" data-section="tacos-dorados">
+                <i class="fas fa-taco"></i>
+                <span>Tacos Dorados</span>
+            </a>
+            <a href="#enchiladas" class="nav-link" data-section="enchiladas">
+                <i class="fas fa-pepper-hot"></i>
+                <span>Enchiladas</span>
+            </a>
+            <a href="#chilaquiles" class="nav-link" data-section="chilaquiles">
+                <i class="fas fa-egg"></i>
+                <span>Chilaquiles</span>
+            </a>
+            <a href="#bebidas" class="nav-link" data-section="bebidas">
+                <i class="fas fa-glass-water"></i>
+                <span>Bebidas</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main class="main-content">
+        
+        <!-- Sección Especialidad de la Casa (Visible por defecto) -->
+        <section class="menu-section active specialty-section" id="especialidad">
+            <div class="section-header specialty-header">
+                <div class="specialty-badge">
+                    <i class="fas fa-star"></i>
+                    <span>Nuestra Especialidad</span>
+                </div>
+                <h2 class="section-title">Tlacoyos Ahogados</h2>
+                <p class="section-description">El platillo estrella de la casa. Tlacoyos tradicionales bañados en nuestras salsas secretas</p>
+            </div>
+            <div class="menu-grid" id="especialidad-grid">
+                <!-- Los items se cargarán dinámicamente con JavaScript -->
+            </div>
+        </section>
+
+        <!-- Sección Tlacoyos -->
+        <section class="menu-section" id="tlacoyos">
+            <div class="section-header">
+                <h2 class="section-title">Tlacoyos Tradicionales</h2>
+                <p class="section-description">Hechos con masa de maíz azul, rellenos frescos del día</p>
+            </div>
+            <div class="menu-grid" id="tlacoyos-grid">
+                <!-- Los items se cargarán dinámicamente con JavaScript -->
+            </div>
+        </section>
+
+        <!-- Sección Sopes -->
+        <section class="menu-section" id="sopes">
+            <div class="section-header">
+                <h2 class="section-title">Sopes Caseros</h2>
+                <p class="section-description">Sopes hechos a mano con ingredientes frescos</p>
+            </div>
+            <div class="menu-grid" id="sopes-grid">
+                <!-- Los items se cargarán dinámicamente con JavaScript -->
+            </div>
+        </section>
+
+        <!-- Sección Quesadillas -->
+        <section class="menu-section" id="quesadillas">
+            <div class="section-header">
+                <h2 class="section-title">Quesadillas</h2>
+                <p class="section-description">Con queso Oaxaca derretido y rellenos especiales</p>
+            </div>
+            <div class="menu-grid" id="quesadillas-grid">
+                <!-- Los items se cargarán dinámicamente con JavaScript -->
+            </div>
+        </section>
+
+        <!-- Sección Combinadas -->
+        <section class="menu-section" id="combinadas">
+            <div class="section-header">
+                <h2 class="section-title">Combinadas</h2>
+                <p class="section-description">Platillos completos que combinan varios antojitos</p>
+            </div>
+            <div class="menu-grid" id="combinadas-grid">
+                <!-- Los items se cargarán dinámicamente con JavaScript -->
+            </div>
+        </section>
+
+        <!-- Sección Tostadas -->
+        <section class="menu-section" id="tostadas">
+            <div class="section-header">
+                <h2 class="section-title">Tostadas</h2>
+                <p class="section-description">Crujientes tostadas con los mejores ingredientes</p>
+            </div>
+            <div class="menu-grid" id="tostadas-grid">
+                <!-- Los items se cargarán dinámicamente con JavaScript -->
+            </div>
+        </section>
+
+        <!-- Sección Tacos Dorados -->
+        <section class="menu-section" id="tacos-dorados">
+            <div class="section-header">
+                <h2 class="section-title">Tacos Dorados</h2>
+                <p class="section-description">Tacos crujientes rellenos de carne o pollo</p>
+            </div>
+            <div class="menu-grid" id="tacos-dorados-grid">
+                <!-- Los items se cargarán dinámicamente con JavaScript -->
+            </div>
+        </section>
+
+        <!-- Sección Enchiladas -->
+        <section class="menu-section" id="enchiladas">
+            <div class="section-header">
+                <h2 class="section-title">Enchiladas</h2>
+                <p class="section-description">Bañadas en salsa roja o verde, gratinadas al momento</p>
+            </div>
+            <div class="menu-grid" id="enchiladas-grid">
+                <!-- Los items se cargarán dinámicamente con JavaScript -->
+            </div>
+        </section>
+
+        <!-- Sección Chilaquiles -->
+        <section class="menu-section" id="chilaquiles">
+            <div class="section-header">
+                <h2 class="section-title">Chilaquiles</h2>
+                <p class="section-description">Perfectos para desayunar, con totopos caseros</p>
+            </div>
+            <div class="menu-grid" id="chilaquiles-grid">
+                <!-- Los items se cargarán dinámicamente con JavaScript -->
+            </div>
+        </section>
+
+        <!-- Sección Bebidas -->
+        <section class="menu-section" id="bebidas">
+            <div class="section-header">
+                <h2 class="section-title">Bebidas</h2>
+                <p class="section-description">Refrescos, aguas frescas y cervezas para acompañar</p>
+            </div>
+            
+            <!-- Subsecciones de bebidas -->
+            <div class="beverage-categories">
+                <div class="beverage-category">
+                    <h3 class="category-subtitle">Refrescos</h3>
+                    <div class="menu-grid" id="refrescos-grid">
+                        <!-- Items de refrescos -->
+                    </div>
+                </div>
+                
+                <div class="beverage-category">
+                    <h3 class="category-subtitle">Aguas Frescas</h3>
+                    <div class="menu-grid" id="aguas-grid">
+                        <!-- Items de aguas frescas -->
+                    </div>
+                </div>
+                
+                <div class="beverage-category">
+                    <h3 class="category-subtitle">Cervezas</h3>
+                    <div class="menu-grid" id="cervezas-grid">
+                        <!-- Items de cervezas -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal para Detalles del Platillo -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img src="" alt="" id="modalImage" class="modal-image">
+                    <div class="modal-badge" id="modalBadge" style="display: none;"></div>
+                </div>
+                <div class="modal-info">
+                    <h3 class="modal-title" id="modalTitle"></h3>
+                    <p class="modal-description" id="modalDescription"></p>
+                    <div class="modal-details">
+                        <span class="modal-price" id="modalPrice"></span>
+                        <div class="modal-tags" id="modalTags"></div>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn-order">
+                            <i class="fas fa-shopping-cart"></i>
+                            Ordenar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="contact-section">
+                <h3>📍 Visítanos</h3>
+                <p>Calle Tradicional #123, Centro Histórico</p>
+                <p>📞 (55) 1234-5678</p>
+                <p>⏰ Lun-Dom: 7:00 AM - 10:00 PM</p>
+            </div>
+            <div class="social-section">
+                <h3>🌮 Síguenos</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2024 Antojitos Mexicanos Paty</p>
+                <p>Auténtico sabor mexicano desde 1985 🇲🇽</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/menu-v2-data.js"></script>
+    <script src="js/menu-v2-script.js"></script>
+</body>
+</html>

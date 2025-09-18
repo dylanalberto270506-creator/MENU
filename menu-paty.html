@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antojitos Mexicanos Paty - Menú Digital</title>
+    <link rel="stylesheet" href="css/menu-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Principal -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo-section">
+                <div class="mexican-flag">🇲🇽</div>
+                <h1 class="main-title">Antojitos Mexicanos Paty</h1>
+                <p class="subtitle">Auténtico sabor tradicional desde 1985</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Barra de Navegación -->
+    <nav class="navigation">
+        <div class="nav-container">
+            <button class="nav-btn active" data-category="menu-principal" id="btn-menu">
+                <i class="fas fa-utensils"></i>
+                Menú Principal
+            </button>
+            <button class="nav-btn" data-category="bebidas" id="btn-bebidas">
+                <i class="fas fa-coffee"></i>
+                Bebidas
+            </button>
+            <button class="nav-btn" data-category="postres" id="btn-postres">
+                <i class="fas fa-birthday-cake"></i>
+                Postres
+            </button>
+            <button class="nav-btn" data-category="especialidades" id="btn-especialidades">
+                <i class="fas fa-star"></i>
+                Especialidades
+            </button>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main class="main-content">
+        <div class="content-header">
+            <h2 class="section-title">Nuestros Antojitos</h2>
+            <p class="section-description">Platillos preparados con ingredientes frescos y recetas tradicionales</p>
+        </div>
+
+        <!-- Sección Menú Principal -->
+        <section class="menu-section active" id="menu-principal">
+            <div class="menu-grid">
+                <!-- Tlacoyos -->
+                <article class="menu-item">
+                    <div class="item-image">
+                        <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=🌽+Tlacoyos" alt="Tlacoyos" loading="lazy">
+                        <div class="item-badge">Popular</div>
+                    </div>
+                    <div class="item-content">
+                        <h3 class="item-title">Tlacoyos</h3>
+                        <p class="item-description">Tradicionales tlacoyos de masa azul rellenos de frijol, requesón o chicharrón. Servidos con salsa verde, queso y crema.</p>
+                        <div class="item-details">
+                            <span class="price">$45</span>
+                            <div class="item-tags">
+                                <span class="tag vegetarian">Vegetariano</span>
+                                <span class="tag traditional">Tradicional</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Sopes -->
+                <article class="menu-item">
+                    <div class="item-image">
+                        <img src="https://via.placeholder.com/300x200/CD853F/FFFFFF?text=🌮+Sopes" alt="Sopes" loading="lazy">
+                        <div class="item-badge">Favorito</div>
+                    </div>
+                    <div class="item-content">
+                        <h3 class="item-title">Sopes</h3>
+                        <p class="item-description">Sopes hechos a mano con masa fresca, frijoles refritos, lechuga, tomate, queso, crema y su elección de carne.</p>
+                        <div class="item-details">
+                            <span class="price">$50</span>
+                            <div class="item-tags">
+                                <span class="tag handmade">Hecho a mano</span>
+                                <span class="tag customizable">Personalizable</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Quesadillas -->
+                <article class="menu-item">
+                    <div class="item-image">
+                        <img src="https://via.placeholder.com/300x200/DAA520/FFFFFF?text=🧀+Quesadillas" alt="Quesadillas" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 class="item-title">Quesadillas</h3>
+                        <p class="item-description">Quesadillas de maíz o harina rellenas de queso Oaxaca, hongos, flor de calabaza, chicharrón o huitlacoche.</p>
+                        <div class="item-details">
+                            <span class="price">$35 - $55</span>
+                            <div class="item-tags">
+                                <span class="tag cheese">Con queso</span>
+                                <span class="tag variety">Variedad</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tlacoyos Ahogados -->
+                <article class="menu-item">
+                    <div class="item-image">
+                        <img src="https://via.placeholder.com/300x200/B22222/FFFFFF?text=🌶️+Ahogados" alt="Tlacoyos Ahogados" loading="lazy">
+                        <div class="item-badge">Picante</div>
+                    </div>
+                    <div class="item-content">
+                        <h3 class="item-title">Tlacoyos Ahogados</h3>
+                        <p class="item-description">Tlacoyos bañados en salsa roja o verde picante, acompañados de cebolla, queso fresco y crema. Una explosión de sabor.</p>
+                        <div class="item-details">
+                            <span class="price">$55</span>
+                            <div class="item-tags">
+                                <span class="tag spicy">Picante</span>
+                                <span class="tag signature">Especialidad</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Flautas -->
+                <article class="menu-item">
+                    <div class="item-image">
+                        <img src="https://via.placeholder.com/300x200/FF8C00/FFFFFF?text=🌯+Flautas" alt="Flautas" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 class="item-title">Flautas</h3>
+                        <p class="item-description">Crujientes flautas doradas rellenas de pollo deshebrado o papa, acompañadas con lechuga, crema, queso y salsa.</p>
+                        <div class="item-details">
+                            <span class="price">$48</span>
+                            <div class="item-tags">
+                                <span class="tag crispy">Crujiente</span>
+                                <span class="tag protein">Rica en proteína</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Pambazos -->
+                <article class="menu-item">
+                    <div class="item-image">
+                        <img src="https://via.placeholder.com/300x200/DC143C/FFFFFF?text=🥪+Pambazos" alt="Pambazos" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 class="item-title">Pambazos</h3>
+                        <p class="item-description">Pan especial bañado en salsa de chile guajillo, relleno de papa con chorizo, lechuga, crema y queso fresco.</p>
+                        <div class="item-details">
+                            <span class="price">$52</span>
+                            <div class="item-tags">
+                                <span class="tag filling">Abundante</span>
+                                <span class="tag comfort">Comfort food</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Chilaquiles -->
+                <article class="menu-item">
+                    <div class="item-image">
+                        <img src="https://via.placeholder.com/300x200/228B22/FFFFFF?text=🍳+Chilaquiles" alt="Chilaquiles" loading="lazy">
+                        <div class="item-badge">Desayuno</div>
+                    </div>
+                    <div class="item-content">
+                        <h3 class="item-title">Chilaquiles</h3>
+                        <p class="item-description">Totopos caseros bañados en salsa verde o roja, coronados con huevo, queso, cebolla y crema. Perfectos para desayunar.</p>
+                        <div class="item-details">
+                            <span class="price">$65</span>
+                            <div class="item-tags">
+                                <span class="tag breakfast">Desayuno</span>
+                                <span class="tag homemade">Casero</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Enchiladas -->
+                <article class="menu-item">
+                    <div class="item-image">
+                        <img src="https://via.placeholder.com/300x200/8B0000/FFFFFF?text=🌮+Enchiladas" alt="Enchiladas" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 class="item-title">Enchiladas</h3>
+                        <p class="item-description">Tortillas de maíz rellenas de pollo, bañadas en salsa roja o verde, gratinadas con queso y acompañadas de frijoles.</p>
+                        <div class="item-details">
+                            <span class="price">$70</span>
+                            <div class="item-tags">
+                                <span class="tag complete">Platillo completo</span>
+                                <span class="tag traditional">Tradicional</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Otras secciones (ocultas por defecto) -->
+        <section class="menu-section" id="bebidas">
+            <div class="menu-grid">
+                <article class="menu-item">
+                    <div class="item-image">
+                        <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=☕+Café" alt="Café de Olla" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 class="item-title">Café de Olla</h3>
+                        <p class="item-description">Tradicional café preparado con canela y piloncillo en olla de barro.</p>
+                        <div class="item-details">
+                            <span class="price">$25</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-section" id="postres">
+            <div class="menu-grid">
+                <article class="menu-item">
+                    <div class="item-image">
+                        <img src="https://via.placeholder.com/300x200/DDA0DD/FFFFFF?text=🍮+Flan" alt="Flan Casero" loading="lazy">
+                    </div>
+                    <div class="item-content">
+                        <h3 class="item-title">Flan Casero</h3>
+                        <p class="item-description">Suave flan de vainilla con caramelo dorado, preparado con receta tradicional.</p>
+                        <div class="item-details">
+                            <span class="price">$35</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-section" id="especialidades">
+            <div class="menu-grid">
+                <article class="menu-item">
+                    <div class="item-image">
+                        <img src="https://via.placeholder.com/300x200/FF69B4/FFFFFF?text=👑+Combo" alt="Combo Paty" loading="lazy">
+                        <div class="item-badge">Especial</div>
+                    </div>
+                    <div class="item-content">
+                        <h3 class="item-title">Combo Paty</h3>
+                        <p class="item-description">Combinación especial: 2 sopes + 1 quesadilla + bebida + postre. ¡El favorito de la casa!</p>
+                        <div class="item-details">
+                            <span class="price">$95</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="contact-info">
+                <h3>📍 Visítanos</h3>
+                <p>Calle Tradicional #123, Centro Histórico</p>
+                <p>📞 (55) 1234-5678</p>
+                <p>⏰ Lun-Dom: 7:00 AM - 10:00 PM</p>
+            </div>
+            <div class="copyright">
+                <p>© 2024 Antojitos Mexicanos Paty. Todos los derechos reservados.</p>
+                <p>Auténtico sabor mexicano desde 1985 🌮</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/menu-script.js"></script>
+</body>
+</html>
